@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Ethanol or Gas?</string>
-    <string name="dest_calculator">Calculator</string>
-    <string name="dest_favorites">Favorite Stations</string>
+    <string name="dest_calculator">Calculator Screen</string>
+    <string name="dest_favorites">Favorite Stations Screen</string>
     <string name="recommendation_ethanol">Ethanol</string>
     <string name="recommendation_gasoline">Gasoline</string>
     <string name="error_fill_values_before_saving">Fill all fuel prices before saving.</string>
@@ -39,6 +39,6 @@
     <string name="favorite_efficiency">Criterion: %1$s</string>
     <string name="favorite_recommendation">Recommendation: %1$s</string>
     <string name="open_location">Open location</string>
-    <string name="location">Location</string>
+    <string name="location">Go to</string>
     <string name="favorite_created_at">Added at %1$s</string>
 </resources>

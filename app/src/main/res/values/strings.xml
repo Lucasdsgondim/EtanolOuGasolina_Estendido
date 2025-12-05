@@ -3,8 +3,8 @@
 
     <string name="app_name">Etanol ou Gasolina?</string>
 
-    <string name="dest_calculator">Calculadora</string>
-    <string name="dest_favorites">Postos Salvos</string>
+    <string name="dest_calculator">Tela de Calculadora</string>
+    <string name="dest_favorites">Tela de Postos Salvos</string>
 
     <string name="recommendation_ethanol">Etanol</string>
     <string name="recommendation_gasoline">Gasolina</string>
@@ -53,7 +53,7 @@
     <string name="favorite_recommendation">Recomendação: %1$s</string>
 
     <string name="open_location">Abrir localização</string>
-    <string name="location">Localização</string>
+    <string name="location">Ir para</string>
 
     <string name="favorite_created_at">Adicionado em %1$s</string>
 
