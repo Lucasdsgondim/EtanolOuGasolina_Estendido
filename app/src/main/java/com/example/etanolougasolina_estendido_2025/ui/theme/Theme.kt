@@ -39,7 +39,7 @@ fun EtanolOuGasolina_EstendidoTheme(
         darkTheme -> DarkColorScheme
         else -> LightColorScheme
     }.copy(
-        outline = if (darkTheme) Color.White else Color.Black
+        outline = if (darkTheme) Color.White else Color.Black //Ignora o Dynamic Color
     )
 
     MaterialTheme(
